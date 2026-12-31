@@ -2,7 +2,7 @@
 site_name = "BarbaImage"
 site_url = "https://richelbilderbeek.github.io/BarbaImage/"
 repo_url = "https://github.com/richelbilderbeek/BarbaImage"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
